@@ -27,7 +27,7 @@
 <br/>
 <br/>
 
-2) get details of products with id=N
+2) get details of products with id=5
 <img src="https://user-images.githubusercontent.com/55985137/85420398-1afdd080-b5ae-11ea-99f4-b7c43577d032.PNG" alt="get Details of Product with id=5"/>
 <br/>
 <br/>

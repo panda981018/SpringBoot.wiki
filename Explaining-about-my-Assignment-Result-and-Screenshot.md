@@ -23,7 +23,7 @@
 
 <img src="https://user-images.githubusercontent.com/55985137/85400047-c436cd80-b592-11ea-9cbb-2aef5f26759b.PNG" alt="getAllProducts2" width="40%"/>
 
-<img src="https://user-images.githubusercontent.com/55985137/85400076-cef16280-b592-11ea-9d66-5770a946920e.PNG" alt="getAllProducts3" width="40%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85400076-cef16280-b592-11ea-9d66-5770a946920e.PNG" alt="getAllProducts3" width="50%"/>
 <br/>
 <br/>
 
@@ -33,7 +33,7 @@
 <br/>
 
 3) fetch all products of a category
-<img src="https://user-images.githubusercontent.com/55985137/85417121-3c5cbd80-b5aa-11ea-84a7-b411abdf8f03.PNG" alt="fetch all products of a category" width="80%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85417121-3c5cbd80-b5aa-11ea-84a7-b411abdf8f03.PNG" alt="fetch all products of a category"/>
 <br/>
 <br/>
 
@@ -46,7 +46,7 @@
 #### delete(DELETE): delete product with id=N
 삭제
 
-<img src="https://user-images.githubusercontent.com/55985137/85419200-bd1cb900-b5ac-11ea-9818-9f924d4dd1ed.PNG" alt="delete product_id=10" width="80%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85419200-bd1cb900-b5ac-11ea-9818-9f924d4dd1ed.PNG" alt="delete product_id=10" />
 
 <br/>
 <br/>

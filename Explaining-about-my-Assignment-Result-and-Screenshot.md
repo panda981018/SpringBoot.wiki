@@ -33,7 +33,7 @@
 <br/>
 
 3) fetch all products of a category
-<img src="https://user-images.githubusercontent.com/55985137/85417121-3c5cbd80-b5aa-11ea-84a7-b411abdf8f03.PNG" alt="fetch all products of a category"/>
+<img src="https://user-images.githubusercontent.com/55985137/85420725-9069a100-b5ae-11ea-8722-272260fedb8d.PNG"/>
 <br/>
 <br/>
 

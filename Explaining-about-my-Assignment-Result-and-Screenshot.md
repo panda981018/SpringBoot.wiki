@@ -19,16 +19,16 @@
 #### Retrieve/Get(GET)
 
 1) full list of products
-<img src="https://user-images.githubusercontent.com/55985137/85400013-b719de80-b592-11ea-8605-974de576c277.PNG" alt="getAllProducts1" width="50%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85400013-b719de80-b592-11ea-8605-974de576c277.PNG" alt="getAllProducts1" width="45%"/>
 
-<img src="https://user-images.githubusercontent.com/55985137/85400047-c436cd80-b592-11ea-9cbb-2aef5f26759b.PNG" alt="getAllProducts2" width="50%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85400047-c436cd80-b592-11ea-9cbb-2aef5f26759b.PNG" alt="getAllProducts2" width="45%"/>
 
 <img src="https://user-images.githubusercontent.com/55985137/85400076-cef16280-b592-11ea-9d66-5770a946920e.PNG" alt="getAllProducts3" width="50%"/>
 <br/>
 <br/>
 
 2) get details of products with id=N
-<img src="https://user-images.githubusercontent.com/55985137/85416801-dbcd8080-b5a9-11ea-9f20-df6a47b1d983.PNG" alt="get Details of Product with id=5"/>
+<img src="https://user-images.githubusercontent.com/55985137/85420398-1afdd080-b5ae-11ea-99f4-b7c43577d032.PNG" alt="get Details of Product with id=5"/>
 <br/>
 <br/>
 

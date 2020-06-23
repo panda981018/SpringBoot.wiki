@@ -2,7 +2,7 @@
 ## Database
 <img src="https://user-images.githubusercontent.com/55985137/85399718-3824a600-b592-11ea-96fd-dda13394c4ed.PNG" alt="databaseName" width="20%"/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://user-images.githubusercontent.com/55985137/85399976-a9fcef80-b592-11ea-9b56-4fa589f0f9fd.PNG" alt="databaseRecords" width="60%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85399976-a9fcef80-b592-11ea-9b56-4fa589f0f9fd.PNG" alt="databaseRecords" width="80%"/>
 
 ## 실행 화면
 ### 1. Main URL
@@ -19,16 +19,16 @@
 #### Retrieve/Get(GET)
 
 1) full list of products
-<img src="https://user-images.githubusercontent.com/55985137/85400013-b719de80-b592-11ea-8605-974de576c277.PNG" alt="getAllProducts1" width="40%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85400013-b719de80-b592-11ea-8605-974de576c277.PNG" alt="getAllProducts1" width="50%"/>
 
-<img src="https://user-images.githubusercontent.com/55985137/85400047-c436cd80-b592-11ea-9cbb-2aef5f26759b.PNG" alt="getAllProducts2" width="40%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85400047-c436cd80-b592-11ea-9cbb-2aef5f26759b.PNG" alt="getAllProducts2" width="50%"/>
 
 <img src="https://user-images.githubusercontent.com/55985137/85400076-cef16280-b592-11ea-9d66-5770a946920e.PNG" alt="getAllProducts3" width="50%"/>
 <br/>
 <br/>
 
 2) get details of products with id=N
-<img src="https://user-images.githubusercontent.com/55985137/85416801-dbcd8080-b5a9-11ea-9f20-df6a47b1d983.PNG" alt="get Details of Product with id=5" width="80%"/>
+<img src="https://user-images.githubusercontent.com/55985137/85416801-dbcd8080-b5a9-11ea-9f20-df6a47b1d983.PNG" alt="get Details of Product with id=5"/>
 <br/>
 <br/>
 
